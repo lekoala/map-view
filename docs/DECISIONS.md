@@ -39,4 +39,3 @@ Adapters report marker activation through `onSelect(index)`. The core emits `map
 ## D10 — DOM marker visuals and host theme variables
 
 `renderMarker(point, index)` provides only appearance as a fresh detached HTMLElement. It is snapshotted at activation and receives copied point data. Adapters own interaction containers, positioning and SDK resources. Reuse/invalid returns fail the attempt rather than moving application DOM. Package popup styles use CSS custom properties declared on `map-view`; custom marker styling belongs to the application. No engine-specific marker configuration or objects enter the shared API.
-

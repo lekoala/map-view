@@ -6,7 +6,7 @@ The JavaScript entry points run in a browser with DOM globals. Server-side appli
 
 ## Install for development
 
-Requires Bun 1.4.4 (the setup validation version). Run `bun install --frozen-lockfile` and `bun run check`. Then `bun run dev` and visit http://127.0.0.1:4867/demo/index.html. Browser tests require `bunx playwright install` (or a suitable Playwright container).
+Requires Bun 1.5.0 (the setup validation version). Run `bun install --frozen-lockfile` and `bun run check`. Then `bun run dev` and visit http://127.0.0.1:4867/demo/index.html. Browser tests require `bunx playwright install` (or a suitable Playwright container).
 
 ## Declarative usage
 
@@ -99,5 +99,4 @@ The lockfile is included and CI uses frozen installs. See [docs/ROADMAP.md](docs
 
 ## Not in scope
 
-No geocoding, clustering, location selection, automatic provider failover, global camera API, multiple layers, arbitrary HTML popups or fetch-by-URL data source. Leaflet is a future *adapter*, not an underlying engine required by this package.
-
+No geocoding, clustering, location selection, automatic provider failover, global camera API, multiple layers, arbitrary HTML popups or fetch-by-URL data source. Leaflet is a future _adapter_, not an underlying engine required by this package.

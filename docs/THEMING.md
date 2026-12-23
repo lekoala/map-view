@@ -49,37 +49,37 @@ map-view.brand-map {
 }
 ```
 
-| Variable | Default |
-| --- | --- |
-| `--map-view-font-family` | `system-ui, sans-serif` |
-| `--map-view-focus-color` | `#1754a3` |
-| `--map-view-focus-width` | `2px` |
-| `--map-view-focus-offset` | `2px` |
-| `--map-view-popup-background` | `#fff` |
-| `--map-view-popup-color` | `#203047` |
-| `--map-view-popup-min-width` | `160px` |
-| `--map-view-popup-max-width` | `280px` |
-| `--map-view-popup-font-size` | `14px` |
-| `--map-view-popup-line-height` | `1.5` |
-| `--map-view-popup-padding` | `16px` |
-| `--map-view-popup-radius` | `12px` |
-| `--map-view-popup-shadow` | `0 8px 28px #152b4930` |
-| `--map-view-popup-title-size` | `15px` |
-| `--map-view-popup-title-weight` | `650` |
-| `--map-view-popup-title-gap` | `10px` |
-| `--map-view-popup-link-gap` | `6px` |
-| `--map-view-popup-link-padding` | `8px 10px` |
-| `--map-view-popup-link-radius` | `6px` |
-| `--map-view-popup-link-background` | `#edf4ff` |
-| `--map-view-popup-link-hover-background` | `#deebff` |
-| `--map-view-popup-link-color` | `#1754a3` |
-| `--map-view-popup-link-weight` | `500` |
-| `--map-view-popup-close-size` | `24px` |
-| `--map-view-popup-close-inset` | `5px` |
-| `--map-view-popup-close-radius` | `50%` |
-| `--map-view-popup-close-color` | `#526174` |
-| `--map-view-popup-close-hover-background` | `#edf4ff` |
-| `--map-view-popup-close-font-size` | `20px` |
+| Variable                                  | Default                 |
+| ----------------------------------------- | ----------------------- |
+| `--map-view-font-family`                  | `system-ui, sans-serif` |
+| `--map-view-focus-color`                  | `#1754a3`               |
+| `--map-view-focus-width`                  | `2px`                   |
+| `--map-view-focus-offset`                 | `2px`                   |
+| `--map-view-popup-background`             | `#fff`                  |
+| `--map-view-popup-color`                  | `#203047`               |
+| `--map-view-popup-min-width`              | `160px`                 |
+| `--map-view-popup-max-width`              | `280px`                 |
+| `--map-view-popup-font-size`              | `14px`                  |
+| `--map-view-popup-line-height`            | `1.5`                   |
+| `--map-view-popup-padding`                | `16px`                  |
+| `--map-view-popup-radius`                 | `12px`                  |
+| `--map-view-popup-shadow`                 | `0 8px 28px #152b4930`  |
+| `--map-view-popup-title-size`             | `15px`                  |
+| `--map-view-popup-title-weight`           | `650`                   |
+| `--map-view-popup-title-gap`              | `10px`                  |
+| `--map-view-popup-link-gap`               | `6px`                   |
+| `--map-view-popup-link-padding`           | `8px 10px`              |
+| `--map-view-popup-link-radius`            | `6px`                   |
+| `--map-view-popup-link-background`        | `#edf4ff`               |
+| `--map-view-popup-link-hover-background`  | `#deebff`               |
+| `--map-view-popup-link-color`             | `#1754a3`               |
+| `--map-view-popup-link-weight`            | `500`                   |
+| `--map-view-popup-close-size`             | `24px`                  |
+| `--map-view-popup-close-inset`            | `5px`                   |
+| `--map-view-popup-close-radius`           | `50%`                   |
+| `--map-view-popup-close-color`            | `#526174`               |
+| `--map-view-popup-close-hover-background` | `#edf4ff`               |
+| `--map-view-popup-close-font-size`        | `20px`                  |
 
 Content variables work across both adapters. Chrome variables (padding, radius, shadow, close button and tip) style the MapLibre popup; Google's outer InfoWindow and SDK controls retain SDK styling. Custom marker visuals use application CSS rather than these popup variables. Preserve visible focus and adequate contrast when overriding colors.
 

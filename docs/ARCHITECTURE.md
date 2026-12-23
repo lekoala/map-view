@@ -54,4 +54,3 @@ The current Google loader config and MapLibre worker URL affect the page, not on
 ## SDK verification requirements
 
 Real SDK integration remains a release requirement. Verify Google `gm_authFailure` hook, load readiness, worker configuration, edge-case marker keyboard behavior and Google fitBounds maxZoom against installed SDK versions. The fake adapter suite exercises lifecycle contracts but does not validate SDK behavior.
-
