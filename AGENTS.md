@@ -60,4 +60,3 @@ Optional `renderMarker(point, index)` returns application-owned visual DOM. The 
 7. Confirm no package assets missing via npm pack. Set version `0.1.0` and remove `private` only after the release gate is green.
 
 Consumer application migrations belong in their own repositories.
-

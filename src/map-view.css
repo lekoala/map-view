@@ -73,11 +73,6 @@ map-view .map-view-popup-links a:hover {
   background: var(--map-view-popup-link-hover-background);
   text-decoration: underline;
 }
-map-view .map-view-popup-links a:focus-visible,
-map-view .map-view-popup-shell .maplibregl-popup-close-button:focus-visible {
-  outline: var(--map-view-focus-width) solid var(--map-view-focus-color);
-  outline-offset: var(--map-view-focus-offset);
-}
 /* The MapLibre adapter opts into this chrome through Popup.className. */
 map-view .map-view-popup-shell .maplibregl-popup-content {
   padding: var(--map-view-popup-padding);
@@ -96,6 +91,11 @@ map-view .map-view-popup-shell .maplibregl-popup-close-button {
 }
 map-view .map-view-popup-shell .maplibregl-popup-close-button:hover {
   background: var(--map-view-popup-close-hover-background);
+}
+map-view .map-view-popup-links a:focus-visible,
+map-view .map-view-popup-shell .maplibregl-popup-close-button:focus-visible {
+  outline: var(--map-view-focus-width) solid var(--map-view-focus-color);
+  outline-offset: var(--map-view-focus-offset);
 }
 map-view .map-view-popup-shell.maplibregl-popup-anchor-top .maplibregl-popup-tip,
 map-view .map-view-popup-shell.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,

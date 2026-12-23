@@ -48,6 +48,6 @@ Check marker keyboard behavior (linked and label-only), popup links, initial fra
 
 ## CI/release
 
-CI runs verification on Ubuntu and Windows, then browser tests on Chromium, Firefox and WebKit in a Playwright container. Both jobs use Bun 1.4.4 and frozen lockfile installs.
+CI runs verification on Ubuntu and Windows, then browser tests on Chromium, Firefox and WebKit in a Playwright container. Both jobs use Bun 1.5.0 and frozen lockfile installs.
 
 Release gate: check:all, real Google integration and manual assistive-technology checks. Framework-specific integration fixtures are outside this package's release gate; see INTEGRATION.md for consumer configuration guidance.

@@ -4,18 +4,18 @@
 
 `<map-view>`: custom element, light DOM; imported via `@lekoala/map-view/define` or registered by `defineMapView()`.
 
-| Attribute | Default | Meaning |
-| --- | --- | --- |
-| `provider` | `maplibre` | Built-ins: `maplibre`, `google`; or a registered name |
-| `activation` | `click` | `click` / `visible` / `eager` |
-| `map-style` | required for MapLibre | URL to a map style JSON (may be local) |
-| `worker-url` | unspecified | Optional URL for MapLibre worker (global setting) |
-| `api-key` / `map-id` | required for Google | Google API/browser map ID |
-| `zoom` | `12` | Explicit-center zoom, number 0..22 |
-| `max-zoom` | `15` | Single-point zoom and fitBounds cap, number 0..22 |
-| `timeout` | `15000` | Activation deadline in milliseconds, 1..120000 |
-| `lang` | nearest inherited HTML lang | SDK language (Google loader is page-global) |
-| `region` | unspecified | Google region hint |
+| Attribute            | Default                     | Meaning                                               |
+| -------------------- | --------------------------- | ----------------------------------------------------- |
+| `provider`           | `maplibre`                  | Built-ins: `maplibre`, `google`; or a registered name |
+| `activation`         | `click`                     | `click` / `visible` / `eager`                         |
+| `map-style`          | required for MapLibre       | URL to a map style JSON (may be local)                |
+| `worker-url`         | unspecified                 | Optional URL for MapLibre worker (global setting)     |
+| `api-key` / `map-id` | required for Google         | Google API/browser map ID                             |
+| `zoom`               | `12`                        | Explicit-center zoom, number 0..22                    |
+| `max-zoom`           | `15`                        | Single-point zoom and fitBounds cap, number 0..22     |
+| `timeout`            | `15000`                     | Activation deadline in milliseconds, 1..120000        |
+| `lang`               | nearest inherited HTML lang | SDK language (Google loader is page-global)           |
+| `region`             | unspecified                 | Google region hint                                    |
 
 Mandatory `[data-map-canvas]` element with an application-owned fixed/minimum block size. Required `[data-map-points]` `script[type=application/json]` array, even if empty. Optional `[data-map-center]` JSON coordinate. In click mode, provide `[data-map-open]` or call `show()` from application-owned controls. `[data-map-loading]`, `[data-map-error]`, `[data-map-retry]` are app-owned optional UI hooks.
 
@@ -25,8 +25,8 @@ Controls must exist before connection: open/retry listeners are bound once per c
 
 ```json
 [
-  {"latitude":50.85,"longitude":4.35,"label":"Office","data":{"id":42,"type":"office"}},
-  {"latitude":50.9,"longitude":4.4,"links":[{"label":"Profile","href":"/doctors/a"}]}
+  { "latitude": 50.85, "longitude": 4.35, "label": "Office", "data": { "id": 42, "type": "office" } },
+  { "latitude": 50.9, "longitude": 4.4, "links": [{ "label": "Profile", "href": "/doctors/a" }] }
 ]
 ```
 
@@ -69,7 +69,9 @@ export async function mount({ canvas, points, center, options, signal, onError, 
   // Respect signal, and report only fatal asynchronous errors via onError(error).
   // On marker activation, call onSelect?.(index) with its index in points.
   // For custom visuals, use renderMarker?.(point, index) inside your SDK marker.
-  return () => { /* release everything, idempotently */ };
+  return () => {
+    /* release everything, idempotently */
+  };
 }
 ```
 

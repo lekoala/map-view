@@ -7,7 +7,7 @@
 - [x] Session cancellation, retry, deadline and stale mount disposal.
 - [x] Point validation, safe links and center/zoom options.
 - [x] Google and MapLibre adapters, fake-provider tests and offline demo.
-- [x] Frozen lockfile installs and Bun 1.4.4 in CI; verification on Ubuntu and Windows.
+- [x] Frozen lockfile installs and Bun 1.5.0 in CI; verification on Ubuntu and Windows.
 
 ## Review corrections — 2026-11-06
 
@@ -24,19 +24,13 @@
 - [x] Local validation: 7 unit tests, public type tests, generated files, 126 browser tests across Chromium/Firefox/WebKit and package validation.
 - [x] Custom marker DOM via snapshotted `renderMarker(point, index)`, validation/cleanup and host CSS theme variables; see `THEMING.md` and the demo appearance controls.
 
-Installed SDKs: Google loader 2.1.3, Google types 3.66.9 and MapLibre 6.16.0. MapLibre support is deliberately limited to `^6.16.0`; version 5 is not claimed as supported. Google API-double tests exercise lifecycle behavior but do not validate the remote SDK.
+Installed SDKs: Google loader 2.1.3, Google types 3.67.1 and MapLibre 6.23.1. MapLibre support is deliberately limited to `^6.16.0`; version 5 is not claimed as supported. Google API-double tests exercise lifecycle behavior but do not validate the remote SDK.
 
-## Required before 0.1.0
+## Follow-ups
 
-The real MapLibre demo now includes a local background, explicit OpenFreeMap/LFMaps choices, a custom-style input and a metadata-driven details dialog. Both live online styles were smoke-tested in Chromium with visible attribution and marker selection. `map-view:select` is implemented across the built-in adapters and the offline demo; selection carries a copied point (including optional JSON `data`) and its snapshot index. Cross-browser selection and metadata regression tests are part of the automated gate.
-
-- [x] Validate real Google with the local demo key: readiness, keyboard/selection, auth-hook handling, retry, custom markers, bounds zoom cap, center-only map and cleanup via `bun run test:google`.
-- [x] Automate application-owned keyboard/focus transitions, forced colors, reduced motion and CSS enlargement.
 - [ ] Complete manual screen-reader and real browser zoom checks; see `ACCESSIBILITY.md`.
-- [ ] Confirm CI results on Ubuntu and Windows; local results are not a CI run.
-- [ ] Set version 0.1.0 and remove private only after all release gates pass.
 
-Release evidence and finalization steps are tracked in `RELEASE.md`. Consumer-specific PHP/framework fixtures are not required for this release.
+The release process is documented in `RELEASE.md`. Consumer-specific PHP/framework fixtures are not a package release requirement.
 
 ## Potential after 0.1
 
